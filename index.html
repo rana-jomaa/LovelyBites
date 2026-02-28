@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Cake Shop</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+    />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Quicksand:wght@400;500;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body style="background-color: #ffebf5">
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#hero-section" style="color: #b30c62">Lovely Bites</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" href="#hero-section">Home</a>
+        </li>
+  
+        <li class="nav-item">
+          <a class="nav-link" href="#about-section">About</a>
+        </li>
+       <li class="nav-item">
+          <a class="nav-link" href="#products-section">Our Products</a>
+        </li>
+
+         <li class="nav-item">
+          <a class="nav-link" href="#services-section">Services Section</a>
+        </li>
+
+          <li class="nav-item">
+          <a class="nav-link" href="#pricing-section">Pricing</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#gallery-section">Gallery</a>
+        </li>
+      
+        <li class="nav-item">
+          <a class="nav-link" href="#contact-section">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+
+ <!-- Hero Section -->
+<section
+  class="text-start d-flex align-items-center mt-5"
+  id="hero-section"
+  style="
+    background-image: url('./hero photo.png');
+    background-size: cover;
+    background-position: center;
+    height: 800px;
+  "
+>
+  <div class="container">
+    <div class="row">
+      <div class="col-12 col-md-10 col-lg-6">
+        <h2
+          class="fw-bold display-4 mb-3"
+          style="color: #d63384; font-family: 'Pacifico', cursive;"
+        >
+          Welcome to Lovely Bites
+        </h2>
+        <p
+          class="lead mb-4"
+          style="color: #6c1d45; font-size: 1.5rem; font-weight: 500;"
+        >
+          Delicious Cakes Made with Love & Magic
+        </p>
+        <a
+          href="#"
+          class="btn"
+          style="
+            background-color: #d63384;
+            color: #ffffff;
+            font-family: 'Quicksand', sans-serif;
+            font-size: 18px;
+            padding: 10px 25px;
+            border-radius: 25px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            transition: 0.3s ease;
+          "
+          onmouseover="this.style.backgroundColor='#b30c62'"
+          onmouseout="this.style.backgroundColor='#d63384'"
+        >
+          Order Now
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+ <section class="py-5 text-center" id="about-section" style="background-color: #fff0f6;">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-12 col-md-6 mb-4 mb-md-0">
+        <h2
+          class="fw-bold mb-3 display-4"
+          style="color: #d63384; font-family: 'Playfair Display', serif; text-shadow: 1px 1px 2px #f8bbd0;"
+        >
+          Flavors That Captivate Your Senses
+        </h2>
+      </div>
+
+      <div class="col-12 col-md-6">
+        <p
+          class="text-muted lead"
+          style="font-size: 1.25rem; line-height: 1.8; font-family: 'Quicksand', sans-serif;"
+        >
+          At Lovely Bites, every cake is crafted with passion and care to bring you unforgettable flavors and delightful moments. Taste the magic in every bite!
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Our Product -->
+<section class="py-5" id="products-section" style="background-color: #fff0f6;">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2
+        class="fw-bold"
+        style="color: #d63384; font-family: 'Trebuchet MS', sans-serif;"
+      >
+        Our Products
+      </h2>
+      <p class="fs-5" style="color: #7b043f;">
+        Explore our best-selling cakes
+      </p>
+      <div
+        style="
+          width: 60px;
+          height: 4px;
+          background-color: #b30c62;
+          margin: 0 auto;
+          border-radius: 2px;
+        "
+      ></div>
+    </div>
+
+    <div class="row g-4">
+      <!-- Product Card Template -->
+      <div class="col-md-6 col-lg-4" id="product-section1">
+        <div
+          class="card shadow-sm h-100"
+          style="border-radius: 15px; overflow: hidden; box-shadow: 0 6px 15px rgba(214, 51, 132, 0.3);"
+        >
+          <img
+            src="./1.img.jpg"
+            class="card-img-top"
+            style="height: 300px; object-fit: cover; transition: transform 0.3s ease;"
+            alt="Cake 1"
+            onmouseover="this.style.transform='scale(1.05)'"
+            onmouseout="this.style.transform='scale(1)'"
+          />
+          <div class="card-body">
+            <h5 class="card-title" style="color: #b30c62; font-family: 'Playfair Display', serif;">
+              Whispers of a Butterfly
+            </h5>
+            <p class="card-text text-muted" style="font-family: 'Quicksand', sans-serif; line-height: 1.6;">
+              Grace your celebration with this enchanting butterfly-shaped cake — a delicate masterpiece in soft pastels, decorated with creamy textures, scattered petals, and an elegant butterfly topper.
+            </p>
+            <a
+              href="#"
+              class="btn btn-sm"
+              style="
+                background-color: #d63384;
+                color: white;
+                border-radius: 25px;
+                padding: 8px 20px;
+                font-family: 'Quicksand', sans-serif;
+                transition: background-color 0.3s ease;
+              "
+              onmouseover="this.style.backgroundColor='#b30c62'"
+              onmouseout="this.style.backgroundColor='#d63384'"
+              >Order</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4" id="product-section2">
+        <div
+          class="card shadow-sm h-100"
+          style="border-radius: 15px; overflow: hidden; box-shadow: 0 6px 15px rgba(214, 51, 132, 0.3);"
+        >
+          <img
+            src="./2.img.jpg"
+            class="card-img-top"
+            style="height: 300px; object-fit: cover; transition: transform 0.3s ease;"
+            alt="Cake 2"
+            onmouseover="this.style.transform='scale(1.05)'"
+            onmouseout="this.style.transform='scale(1)'"
+          />
+          <div class="card-body">
+            <h5 class="card-title" style="color: #b30c62; font-family: 'Playfair Display', serif;">
+              Elegant Minimalist Charm
+            </h5>
+            <p class="card-text text-muted" style="font-family: 'Quicksand', sans-serif; line-height: 1.6;">
+              This stunning white tiered cake embraces a minimalist yet luxurious design. Decorated with dainty black bows and classic piped cream borders, it exudes timeless elegance.
+            </p>
+            <a
+              href="#"
+              class="btn btn-sm"
+              style="
+                background-color: #d63384;
+                color: white;
+                border-radius: 25px;
+                padding: 8px 20px;
+                font-family: 'Quicksand', sans-serif;
+                transition: background-color 0.3s ease;
+              "
+              onmouseover="this.style.backgroundColor='#b30c62'"
+              onmouseout="this.style.backgroundColor='#d63384'"
+              >Order</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4" id="product-section3">
+        <div
+          class="card shadow-sm h-100"
+          style="border-radius: 15px; overflow: hidden; box-shadow: 0 6px 15px rgba(214, 51, 132, 0.3);"
+        >
+          <img
+            src="./3.img.jpg"
+            class="card-img-top"
+            style="height: 300px; object-fit: cover; transition: transform 0.3s ease;"
+            alt="Cake 3"
+            onmouseover="this.style.transform='scale(1.05)'"
+            onmouseout="this.style.transform='scale(1)'"
+          />
+          <div class="card-body">
+            <h5 class="card-title" style="color: #b30c62; font-family: 'Playfair Display', serif;">
+              Winter Wonderland Delight
+            </h5>
+            <p class="card-text text-muted" style="font-family: 'Quicksand', sans-serif; line-height: 1.6;">
+              Step into a frosty fairytale with this dreamy blue cake. Featuring intricate piping, snowflake accents, and creamy garlands — a magical centerpiece for your winter event.
+            </p>
+            <a
+              href="#"
+              class="btn btn-sm"
+              style="
+                background-color: #d63384;
+                color: white;
+                border-radius: 25px;
+                padding: 8px 20px;
+                font-family: 'Quicksand', sans-serif;
+                transition: background-color 0.3s ease;
+              "
+              onmouseover="this.style.backgroundColor='#b30c62'"
+              onmouseout="this.style.backgroundColor='#d63384'"
+              >Order</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<div class="container mt-5" id="services-section">
+  <div class="row">
+    <!-- Intro text -->
+    <div class="col-md-4" id="intro-section">
+      <h1 style="font-size: 48px; color: #d63384; font-family: 'Playfair Display', serif; font-weight: 700;">
+        Sweet Moments Await
+      </h1>
+      <p
+        class="text-muted"
+        style="font-size: 18px; font-family: 'Quicksand', sans-serif; line-height: 1.6;"
+      >
+        Discover delightful treats crafted with love to sweeten your day and bring smiles to every celebration.
+      </p>
+    </div>
+
+    <!-- Image -->
+    <div class="col-md-4 mb-4 d-flex justify-content-center align-items-center">
+      <img src="./4.img.jpg" class="img-fluid rounded-4 shadow-sm" alt="Delicious cake" />
+    </div>
+
+    <!-- Cards -->
+    <div class="col-md-4">
+      <div class="row g-3">
+        <!-- Card 1 -->
+        <div class="col-12 col-sm-6">
+          <div
+            class="card p-4 rounded-3 shadow-sm"
+            style="background-color: #f8bbd0;"
+          >
+            <h3
+              class="card-title"
+              style="font-size: 20px; color: #6c1d45; font-family: 'Playfair Display', serif;"
+            >
+              Fresh Ingredients
+            </h3>
+            <p
+              class="card-text"
+              style="font-family: 'Quicksand', sans-serif; color: #4a2c40;"
+            >
+              We use only the finest and freshest ingredients to ensure delicious flavors.
+            </p>
+            <a
+              href="#"
+              style="color: #d63384; font-weight: 600; text-decoration: none;"
+              onmouseover="this.style.color='#b30c62'"
+              onmouseout="this.style.color='#d63384'"
+            >
+              View More
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-12 col-sm-6">
+          <div
+            class="card p-4 rounded-3 shadow-sm"
+            style="background-color: #fde4ec;"
+          >
+            <h3
+              class="card-title"
+              style="font-size: 20px; color: #6c1d45; font-family: 'Playfair Display', serif;"
+            >
+              Custom Designs
+            </h3>
+            <p
+              class="card-text"
+              style="font-family: 'Quicksand', sans-serif; color: #4a2c40;"
+            >
+              Tailored cake designs to make your special moments unforgettable.
+            </p>
+            <a
+              href="#"
+              style="color: #d63384; font-weight: 600; text-decoration: none;"
+              onmouseover="this.style.color='#b30c62'"
+              onmouseout="this.style.color='#d63384'"
+            >
+              View More
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-12 col-sm-6">
+          <div
+            class="card p-4 rounded-3 shadow-sm"
+            style="background-color: #fde4ec;"
+          >
+            <h3
+              class="card-title"
+              style="font-size: 20px; color: #6c1d45; font-family: 'Playfair Display', serif;"
+            >
+              Fast Delivery
+            </h3>
+            <p
+              class="card-text"
+              style="font-family: 'Quicksand', sans-serif; color: #4a2c40;"
+            >
+              Get your cakes delivered fresh and on time, wherever you are.
+            </p>
+            <a
+              href="#"
+              style="color: #d63384; font-weight: 600; text-decoration: none;"
+              onmouseover="this.style.color='#b30c62'"
+              onmouseout="this.style.color='#d63384'"
+            >
+              View More
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-12 col-sm-6">
+          <div
+            class="card p-4 rounded-3 shadow-sm"
+            style="background-color: #f8bbd0;"
+          >
+            <h3
+              class="card-title"
+              style="font-size: 20px; color: #6c1d45; font-family: 'Playfair Display', serif;"
+            >
+              Excellent Support
+            </h3>
+            <p
+              class="card-text"
+              style="font-family: 'Quicksand', sans-serif; color: #4a2c40;"
+            >
+              We're here to help with any questions or custom requests you have.
+            </p>
+            <a
+              href="#"
+              style="color: #d63384; font-weight: 600; text-decoration: none;"
+              onmouseover="this.style.color='#b30c62'"
+              onmouseout="this.style.color='#d63384'"
+            >
+              View More
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<section class="py-5" id="  " style="background-color: #ffe6f0;">
+  <div class="container text-center">
+    <div class="row g-4 justify-content-center">
+      <!-- Cake 1 -->
+      <div class="col-12 col-sm-6 col-md-3">
+        <img
+          src="./1.photo.png"
+          class="img-fluid rounded-3 shadow-sm"
+          style="height: 200px; object-fit: cover; width: 100%; transition: transform 0.3s ease;"
+          alt="Vintage Chocolate Delight"
+          onmouseover="this.style.transform='scale(1.05)'"
+          onmouseout="this.style.transform='scale(1)'"
+        />
+        <p class="mt-3 text-muted" style="font-family: 'Quicksand', sans-serif; font-size: 1rem; line-height: 1.5;">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Excepturi vitae, vel repellendus dolores unde similique!
+        </p>
+        <h5 class="fw-bold" style="color: #b30c62; font-family: 'Playfair Display', serif; font-size: 1.25rem;">
+          Vintage Chocolate Delight
+        </h5>
+      </div>
+
+      <!-- Cake 2 -->
+      <div class="col-12 col-sm-6 col-md-3">
+        <img
+          src="./2.photo.png"
+          class="img-fluid rounded-3 shadow-sm"
+          style="height: 200px; object-fit: cover; width: 100%; transition: transform 0.3s ease;"
+          alt="Cute & Cuddly Kawaii Cake"
+          onmouseover="this.style.transform='scale(1.05)'"
+          onmouseout="this.style.transform='scale(1)'"
+        />
+        <p class="mt-3 text-muted" style="font-family: 'Quicksand', sans-serif; font-size: 1rem; line-height: 1.5;">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Excepturi vitae, vel repellendus dolores unde similique!
+        </p>
+        <h5 class="fw-bold" style="color: #b30c62; font-family: 'Playfair Display', serif; font-size: 1.25rem;">
+          Cute & Cuddly Kawaii Cake
+        </h5>
+      </div>
+
+      <!-- Cake 3 -->
+      <div class="col-12 col-sm-6 col-md-3">
+        <img
+          src="./3.photo.png"
+          class="img-fluid rounded-3 shadow-sm"
+          style="height: 200px; object-fit: cover; width: 100%; transition: transform 0.3s ease;"
+          alt="Petal Blush Elegance"
+          onmouseover="this.style.transform='scale(1.05)'"
+          onmouseout="this.style.transform='scale(1)'"
+        />
+        <p class="mt-3 text-muted" style="font-family: 'Quicksand', sans-serif; font-size: 1rem; line-height: 1.5;">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Excepturi vitae, vel repellendus dolores unde similique!
+        </p>
+        <h5 class="fw-bold" style="color: #b30c62; font-family: 'Playfair Display', serif; font-size: 1.25rem;">
+          Petal Blush Elegance
+        </h5>
+      </div>
+
+      <!-- Cake 4 -->
+      <div class="col-12 col-sm-6 col-md-3">
+        <img
+          src="./4.photo.png"
+          class="img-fluid rounded-3 shadow-sm"
+          style="height: 200px; object-fit: cover; width: 100%; transition: transform 0.3s ease;"
+          alt="Sage Vintage Charm"
+          onmouseover="this.style.transform='scale(1.05)'"
+          onmouseout="this.style.transform='scale(1)'"
+        />
+        <p class="mt-3 text-muted" style="font-family: 'Quicksand', sans-serif; font-size: 1rem; line-height: 1.5;">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Excepturi vitae, vel repellendus dolores unde similique!
+        </p>
+        <h5 class="fw-bold" style="color: #b30c62; font-family: 'Playfair Display', serif; font-size: 1.25rem;">
+          Sage Vintage Charm
+        </h5>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="py-5" style="background-color: #fff0f6;"
+id="  "
+>
+  <div class="container">
+    <div class="row align-items-center g-4">
+      
+      <!-- Block 1 -->
+      <div class="col-12 col-md-4 text-center text-md-start">
+        <img
+          src="./img2.jpg"
+          class="img-fluid mb-3 w-75 mx-auto mx-md-0 rounded-4 shadow-sm"
+          alt="img1"
+          style="object-fit: cover;"
+        />
+        <div class="bg-light p-4 rounded-3 shadow-sm">
+          <h5
+            class="fw-bold"
+            style="color: #d63384; font-family: 'Playfair Display', serif;"
+          >
+            01
+          </h5>
+          <p
+            class="mb-0"
+            style="font-family: 'Quicksand', sans-serif; color: #5a2a49; line-height: 1.6;"
+          >
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo, omnis assumenda, harum reprehenderit iure sequi molestiae laboriosam voluptate quis eveniet architecto minus quam, voluptatum asperiores!
+          </p>
+        </div>
+      </div>
+
+      <!-- Block 2 -->
+      <div class="col-12 col-md-4 text-center">
+        <img
+          src="./img1.jpg"
+          class="img-fluid rounded-4 shadow-sm"
+          alt="img2"
+          style="max-width: 100%; object-fit: cover;"
+        />
+      </div>
+
+      <!-- Block 3 -->
+      <div class="col-12 col-md-4">
+        <div
+          class="p-4 rounded-3 shadow-sm"
+          style="background-color: #d63384; color: white; font-family: 'Quicksand', sans-serif;"
+        >
+          <h5 class="fw-bold">02</h5>
+          <p class="mb-0">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta dolorem inventore amet facere odio commodi neque quae necessitatibus, expedita qui.
+          </p>
+        </div>
+        <p
+          class="text-muted mt-3"
+          style="font-family: 'Quicksand', sans-serif; color: #6c1d45; line-height: 1.6;"
+        >
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente accusamus explicabo sequi accusantium, optio vel quam inventore corporis minus, maiores dolorum nemo repellat quae sed!
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="py-5" id="services-section">
+  <div class="container mt-5">
+    <div class="row">
+      <!-- Card 1 -->
+      <div class="col-12 col-md-4 mb-4">
+        <div
+          class="card p-4 rounded-4 shadow-sm"
+          style="background-color: #7bb4dd;"
+        >
+          <img
+            src="./image1.jpg"
+            class="card-img-top rounded-3"
+            alt="Image 1"
+            style="width: 100%; height: 370px; object-fit: cover;"
+          />
+          <h4
+            class="card-title mt-3 ms-3"
+            style="color: #fbe9f1; font-family: 'Playfair Display', serif;"
+          >
+            Lorem ipsum dolor sit.
+          </h4>
+          <h2
+            class="card-title ms-3"
+            style="color: #fbe9f1; font-family: 'Playfair Display', serif;"
+          >
+            Lorem, ipsum.
+          </h2>
+          <p
+            class="card-text ms-3"
+            style="color: #fbe9f1; font-family: 'Quicksand', sans-serif;"
+          >
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Pariatur
+            sed distinctio totam officiis consectetur praesentium minima modi
+            molestiae temporibus possimus.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-12 col-md-4 mb-4">
+        <div
+          class="card p-4 rounded-4 shadow-sm"
+          style="background-color: #ffabd5;"
+        >
+          <img
+            src="./image.jpg"
+            class="card-img-top rounded-3"
+            alt="Image 2"
+            style="width: 100%; height: auto; object-fit: cover;"
+          />
+          <h4
+            class="card-title mt-3 ms-3"
+            style="color: #b30c62; font-family: 'Playfair Display', serif;"
+          >
+            Lorem ipsum dolor sit.
+          </h4>
+          <h2
+            class="card-title ms-3"
+            style="color: #b30c62; font-family: 'Playfair Display', serif;"
+          >
+            Lorem, ipsum.
+          </h2>
+          <p
+            class="card-text ms-3"
+            style="color: #b30c62; font-family: 'Quicksand', sans-serif;"
+          >
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Pariatur
+            sed distinctio totam officiis consectetur praesentium minima modi
+            molestiae temporibus possimus.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-12 col-md-4 mb-4">
+        <div
+          class="card p-4 rounded-4 shadow-sm"
+          style="background-color: #7bb4dd;"
+        >
+          <img
+            src="./image3.jpg"
+            class="card-img-top rounded-3"
+            alt="Image 3"
+            style="width: 100%; height: auto; object-fit: cover;"
+          />
+          <h4
+            class="card-title mt-3 ms-3"
+            style="color: #fbe9f1; font-family: 'Playfair Display', serif;"
+          >
+            Lorem ipsum dolor sit.
+          </h4>
+          <h2
+            class="card-title ms-3"
+            style="color: #fbe9f1; font-family: 'Playfair Display', serif;"
+          >
+            Lorem, ipsum.
+          </h2>
+          <p
+            class="card-text ms-3"
+            style="color: #fbe9f1; font-family: 'Quicksand', sans-serif;"
+          >
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Pariatur
+            sed distinctio totam officiis consectetur praesentium minima modi
+            molestiae temporibus possimus.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<div class="container mt-5" id="pricing-section" >
+  <div class="row justify-content-center">
+    <div class="col-md-12">
+      <div class="table-responsive">
+        <table
+          class="table table-hover table-borderless align-middle"
+          style="font-family: 'Quicksand', sans-serif;"
+        >
+          <thead>
+            <tr
+              style="
+                font-size: 24px;
+                height: 80px;
+                background-color: #f8d7e1;
+                color: #7b043f;
+                font-weight: 700;
+              "
+            >
+              <th>Cake Type</th>
+              <th class="text-center">Size</th>
+              <th class="text-center">Price</th>
+              <th class="text-center">Availability</th>
+              <th class="text-center">Action</th>
+            </tr>
+          </thead>
+          <tbody
+            class="table-group-divider"
+            style="font-size: 18px; color: #4a2a40;"
+          >
+            <tr style="height: 100px;">
+              <td>Chocolate Cake</td>
+              <td class="text-center">1 kg</td>
+              <td class="text-center">$15</td>
+              <td class="text-center">Available</td>
+              <td class="text-center">
+                <button
+                  class="btn buy-btn"
+                  style="
+                    background-color: #b30c62;
+                    color: #ffebf5;
+                    padding: 8px 16px;
+                    border-radius: 25px;
+                    border: none;
+                    transition: background-color 0.3s ease;
+                  "
+                >
+                  Buy now
+                </button>
+              </td>
+            </tr>
+            <tr style="height: 100px;">
+              <td>Red Velvet</td>
+              <td class="text-center">1.5 kg</td>
+              <td class="text-center">$22</td>
+              <td class="text-center">Pre-order</td>
+              <td class="text-center">
+                <button
+                  class="btn buy-btn"
+                  style="
+                    background-color: #b30c62;
+                    color: #ffebf5;
+                    padding: 8px 16px;
+                    border-radius: 25px;
+                    border: none;
+                    transition: background-color 0.3s ease;
+                  "
+                >
+                  Buy now
+                </button>
+              </td>
+            </tr>
+            <tr style="height: 100px;">
+              <td>Vanilla Cream</td>
+              <td class="text-center">1 kg</td>
+              <td class="text-center">$14</td>
+              <td class="text-center">Available</td>
+              <td class="text-center">
+                <button
+                  class="btn buy-btn"
+                  style="
+                    background-color: #b30c62;
+                    color: #ffebf5;
+                    padding: 8px 16px;
+                    border-radius: 25px;
+                    border: none;
+                    transition: background-color 0.3s ease;
+                  "
+                >
+                  Buy now
+                </button>
+              </td>
+            </tr>
+            <tr style="height: 100px;">
+              <td>Strawberry Delight</td>
+              <td class="text-center">2 kg</td>
+              <td class="text-center">$28</td>
+              <td class="text-center">Limited</td>
+              <td class="text-center">
+                <button
+                  class="btn buy-btn"
+                  style="
+                    background-color: #b30c62;
+                    color: #ffebf5;
+                    padding: 8px 16px;
+                    border-radius: 25px;
+                    border: none;
+                    transition: background-color 0.3s ease;
+                  "
+                >
+                  Buy now
+                </button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .buy-btn:hover {
+    background-color: #7b043f;
+    color: #fff0f6;
+  }
+</style>
+
+<section
+  class="position-relative py-5"
+  id="gallery-section"
+  style="
+    background-image: url('./img.jpg');
+    background-size: cover;
+    background-position: center;
+  "
+>
+  <div
+    class="position-absolute top-0 start-0 w-100 h-100"
+    style="background-color: rgba(255, 255, 255, 0.6); z-index: 1;"
+  ></div>
+
+  <div class="container position-relative" style="z-index: 2;">
+    <div class="row justify-content-center g-4">
+      <!-- Card 1 -->
+      <div class="col-12 col-md-4 mb-4">
+        <div
+          class="card shadow-sm border-0 h-100 rounded-4 p-4"
+          style="background-color: rgba(255, 255, 255, 0.85);"
+        >
+          <div class="card-body text-center">
+            <h5
+              class="card-title fw-bold"
+              style="color: #6b0f3a; font-family: 'Playfair Display', serif;"
+            >
+              Wedding Cakes
+            </h5>
+            <p class="card-text" style="color: #4a2a40;">
+              Elegant and customized wedding cakes to match your special day.
+            </p>
+          </div>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="col-12 col-md-4 mb-4">
+        <div
+          class="card shadow-sm border-0 h-100 rounded-4 p-4"
+          style="background-color: rgba(255, 255, 255, 0.85);"
+        >
+          <div class="card-body text-center">
+            <h5
+              class="card-title fw-bold"
+              style="color: #6b0f3a; font-family: 'Playfair Display', serif;"
+            >
+              Birthday Cakes
+            </h5>
+            <p class="card-text" style="color: #4a2a40;">
+              Fun, colorful, and themed cakes for all ages and celebrations.
+            </p>
+          </div>
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="col-12 col-md-4 mb-4">
+        <div
+          class="card shadow-sm border-0 h-100 rounded-4 p-4"
+          style="background-color: rgba(255, 255, 255, 0.85);"
+        >
+          <div class="card-body text-center">
+            <h5
+              class="card-title fw-bold"
+              style="color: #6b0f3a; font-family: 'Playfair Display', serif;"
+            >
+              Special Events
+            </h5>
+            <p class="card-text" style="color: #4a2a40;">
+              From baby showers to graduations — cakes for every occasion.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="text-white pt-5 pb-3 mt-4" id="contact-section" style="background-color: #440627; font-family: 'Quicksand', sans-serif;">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <h4 class="fw-bold" style="color: #f8d7e6; margin-bottom: 20px;">CakeShop</h4>
+        <p>Your favorite place for delicious handmade cakes.</p>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold" style="color: #f8d7e6; margin-bottom: 20px;">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white text-decoration-none footer-link">Home</a></li>
+          <li><a href="#" class="text-white text-decoration-none footer-link">Products</a></li>
+          <li><a href="#" class="text-white text-decoration-none footer-link">About</a></li>
+          <li><a href="#" class="text-white text-decoration-none footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold" style="color: #f8d7e6; margin-bottom: 20px;">Follow Us</h5>
+        <a href="#" class="text-white me-4 social-icon"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-white me-4 social-icon"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-white me-4 social-icon"><i class="bi bi-twitter-x"></i></a>
+        <a href="#" class="text-white social-icon"><i class="bi bi-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <hr style="border-color: rgba(255, 255, 255, 0.2)" />
+
+    <div class="text-center">
+      <small>&copy; 2025 Rana Jomaa. All rights reserved.</small>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .footer-link:hover {
+    color: #b30c62;
+    text-decoration: underline;
+    cursor: pointer;
+    transition: color 0.3s ease;
+  }
+
+  .social-icon {
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.3s ease;
+  }
+
+  .social-icon:hover {
+    color: #b30c62;
+    transform: scale(1.2);
+  }
+</style>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
